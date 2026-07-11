@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  
+  --color-art-bg: #F8F5F2;
+  --color-art-text: #40342B;
+  --color-art-gold: #B89150;
+  --color-art-sand: #E8DED1;
+  --color-art-sandstone: #D9C5B2;
+}
+
+/* Custom fade effects or global styles if any */
+body {
+  background-color: var(--color-art-bg);
+  color: var(--color-art-text);
+  font-family: var(--font-sans);
+}
+
+.font-serif-luxury {
+  font-family: var(--font-serif);
+}
+
+

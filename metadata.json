@@ -1,0 +1,6 @@
+{
+  "name": "Lunora Fashion",
+  "description": "A high-end luxury fashion boutique featuring curated style edits, seasonal lookbooks, and sophisticated apparel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
