@@ -19,3 +19,4 @@ View your app in AI Studio: https://ai.studio/apps/1a5d7782-b289-486e-ae7e-315f0
 3. Run the app:
    `npm run dev`
 # cloth_shop
+# cloth_shop
